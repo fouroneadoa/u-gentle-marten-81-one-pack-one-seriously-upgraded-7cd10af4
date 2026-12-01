@@ -9,7 +9,6 @@ so write there first and fall back to OUT_DIR.
 """
 
 import os
-import sys
 
 RECIPE = (
     "SMOKY GOCHUJANG CARBONARA NOODLES\n"
